@@ -1,0 +1,64 @@
+$ fsg POSCAR
+FindSpinGroup result
+Input: POSCAR
+OSSG: 65.65.1.1.L
+MSG with SOC: 65.485 Cm'm'm (type 3)
+Magnetic order: Collinear; FiM
+Net moment: 0.03 μB (zero threshold: 0.02 μB)
+
+Symmetry-allowed responses:
+  Spin splitting: without SOC Zeeman; with SOC allowed
+  AHC: without SOC forbidden; with SOC allowed
+  Leading spin texture: without SOC s-wave (order 0, collinear); with SOC s-wave (order 0, collinear)
+
+Interpretation: allowed/forbidden are symmetry statements, not calculated magnitudes.
+More: `--details`, `--show FIELD`, `--json`, or `fsg --help`.
+
+$ fsg POSCAR --space-tol 0.05 --mtol 0.01
+FindSpinGroup result
+Input: POSCAR
+OSSG: 65.65.1.1.L
+MSG with SOC: 65.485 Cm'm'm (type 3)
+Magnetic order: Collinear; FiM
+Net moment: 0.03 μB (zero threshold: 0.01 μB)
+
+Symmetry-allowed responses:
+  Spin splitting: without SOC Zeeman; with SOC allowed
+  AHC: without SOC forbidden; with SOC allowed
+  Leading spin texture: without SOC s-wave (order 0, collinear); with SOC s-wave (order 0, collinear)
+
+Interpretation: allowed/forbidden are symmetry statements, not calculated magnitudes.
+More: `--details`, `--show FIELD`, `--json`, or `fsg --help`.
+
+$ fsg POSCAR --mtol 0.05
+FindSpinGroup result
+Input: POSCAR
+OSSG: 136.65.1.1.L
+MSG with SOC: 136.499 P4_2'/mnm' (type 3)
+Magnetic order: Collinear; AFM(Altermagnet)
+Net moment: 0.03 μB (zero threshold: 0.05 μB)
+
+Symmetry-allowed responses:
+  Spin splitting: without SOC k-dependent; with SOC allowed
+  AHC: without SOC forbidden; with SOC forbidden
+  Leading spin texture: without SOC d-wave (order 2, collinear); with SOC d-wave (order 2, noncoplanar)
+
+Interpretation: allowed/forbidden are symmetry statements, not calculated magnitudes.
+More: `--details`, `--show FIELD`, `--json`, or `fsg --help`.
+
+$ fsg POSCAR --space-tol 0.0005 --mtol 0.05
+FindSpinGroup result
+Input: POSCAR
+OSSG: 6.6.1.1.L
+MSG with SOC: 6.18 Pm (type 1)
+Magnetic order: Collinear; Compensated FiM
+Net moment: 0.03 μB (zero threshold: 0.05 μB)
+
+Symmetry-allowed responses:
+  Spin splitting: without SOC Zeeman; with SOC allowed
+  AHC: without SOC forbidden; with SOC allowed
+  Leading spin texture: without SOC s-wave (order 0, collinear); with SOC s-wave (order 0, collinear)
+
+Interpretation: allowed/forbidden are symmetry statements, not calculated magnitudes.
+More: `--details`, `--show FIELD`, `--json`, or `fsg --help`.
+

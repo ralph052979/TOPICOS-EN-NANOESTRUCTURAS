@@ -1,0 +1,15 @@
+$ fsg final.mcif --write-scif ./resultados/03_MnF2/struct.scif
+{
+  "written_files": [
+    "./resultados/03_MnF2/struct.scif"
+  ],
+  "summary": {
+    "index": "136.65.1.1.L",
+    "conf": "Collinear",
+    "phase": "AFM(Altermagnet)",
+    "magnetic_phase": "AFM(Altermagnet)",
+    "KPOINTS_setting": "acc_primitive",
+    "KPOINTS_real_space_setting": "acc_primitive"
+  }
+}
+

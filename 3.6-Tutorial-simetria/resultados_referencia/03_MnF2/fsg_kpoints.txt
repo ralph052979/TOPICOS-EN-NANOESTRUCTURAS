@@ -1,0 +1,16 @@
+$ fsg final.mcif --write-poscar-kpoints ./resultados/03_MnF2/bands
+{
+  "written_files": [
+    "./resultados/03_MnF2/bands/POSCAR",
+    "./resultados/03_MnF2/bands/KPOINTS"
+  ],
+  "summary": {
+    "index": "136.65.1.1.L",
+    "conf": "Collinear",
+    "phase": "AFM(Altermagnet)",
+    "magnetic_phase": "AFM(Altermagnet)",
+    "KPOINTS_setting": "acc_primitive",
+    "KPOINTS_real_space_setting": "acc_primitive"
+  }
+}
+

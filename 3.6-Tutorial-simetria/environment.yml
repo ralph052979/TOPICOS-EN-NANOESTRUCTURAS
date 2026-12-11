@@ -1,0 +1,17 @@
+# Entorno para el Tutorial 3.6 (análisis de simetría)
+#   conda env create -f environment.yml
+#   conda activate simetria
+name: simetria
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - scipy
+  - pymatgen
+  - spglib>=2.5
+  - pip
+  - pip:
+      - spinspg
+      - spgrep
+      - findspingroup>=0.16

@@ -1,0 +1,27 @@
+$ fsg final.mcif --details
+Input: final.mcif
+Identification:
+OSSG symbol: P -1|4_{2}/ 1|m -1|n 1|m ∞_{001}m|1
+Index: 136.65.1.1.L
+G0: 136 P4_2/mnm; L0: 65 Cmmm; t_index: 2; k_index: 1
+Spin-space point group: HM=∞/mm; Schoenflies=D∞h
+Nontrivial spin-space point group: HM=-1; Schoenflies=Ci
+Space group: 136 P4_2/mnm
+Magnetic space group: 136.499 P4_2'/mnm' (type 3)
+Spin arithmetic crystal class: 4/mmmP
+EMPG: 4/mmm1'
+
+Magnetic phase and properties:
+Configuration: Collinear
+Magnetic phase: AFM(Altermagnet); altermagnet=Yes; spin-orbit magnet=No
+Net moment: 0.0 μB (zero tol 0.02 μB)
+Spin splitting: w/o SOC=k-dependent, w/ SOC=Yes
+AHC: w/o SOC=No, w/ SOC=No
+Spin texture w/o SOC: wave=d-wave; setting=ossg_unit_cartesian; basis=C1*((kx*ky)*sigma_z) + o(k^2)
+Spin texture w/ SOC: wave=d-wave; setting=ossg_unit_cartesian; basis=(C1*ky*kz)*sigma_x + (C1*kx*kz)*sigma_y + (C2*kx*ky)*sigma_z + o(k^2)
+
+Vector constraints:
+SG: polar=No, chiral=No; T-even/P-odd real=0D none; T-even/P-even real=0D none
+OSSG/G0: polar=No, chiral=No; T-even/P-odd real=0D none; T-even/P-even real=0D none; T-odd/P-odd real=0D none; T-odd/P-even real=0D none; T-odd/P-even spin=0D none; T-even/P-even spin=0D none
+MSG: polar=No, chiral=No; T-even/P-odd real=0D none; T-even/P-even real=0D none; T-odd/P-odd real=0D none; T-odd/P-even real=0D none; T-odd/P-even spin=0D none; T-even/P-even spin=0D none
+

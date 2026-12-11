@@ -1,0 +1,8 @@
+SYSTEM = Fe bcc FM (celda cubica, 2 atomos)
+ENCUT  = 500
+ISPIN  = 2
+MAGMOM = 3.0 3.0      ! semilla FM
+ISMEAR = 1
+SIGMA  = 0.1
+EDIFF  = 1E-7
+LORBIT = 11           ! necesario: momentos por atomo en OUTCAR

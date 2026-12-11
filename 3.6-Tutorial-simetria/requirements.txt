@@ -1,0 +1,5 @@
+pymatgen
+spglib>=2.5
+spinspg
+spgrep
+findspingroup>=0.16
